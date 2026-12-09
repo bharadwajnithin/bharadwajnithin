@@ -32,23 +32,25 @@
 public class NithinKS implements SoftwareDeveloper {
 
     private String name       = "Nithin K S";
-    private String role       = "Software Developer | Desktop Support Engineer";
-    private String company    = "[COMPANY NAME]";
+    private String role       = " Desktop Support Engineer";
+    private String company    = "Wipro ";
     private String education  = "B.E Computer Science & Engineering";
     private String location   = "Mysore, Karnataka, India";
+    
+    private String[] fixes = {
+        "Hardware & Software Troubleshooting", "Windows & Linux Support",
+        "Network Issues (LAN / Wi-Fi / VPN)", "Root Cause Analysis"
+    };
 
     private String[] builds = {
         "Java", "Spring Boot", "React", "Python", "Django",
         "REST APIs", "MySQL", "MongoDB"
     };
 
-    private String[] fixes = {
-        "Hardware & Software Troubleshooting", "Windows & Linux Support",
-        "Network Issues (LAN / Wi-Fi / VPN)", "Root Cause Analysis"
-    };
+    
 
-    private String[] lookingFor = {
-        "Software Engineer", "Java Backend Developer"
+    private String[] work_as = {
+        " Desktop support engineer."
     };
 
     @Override
