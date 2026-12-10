@@ -84,7 +84,7 @@ My primary interests:
 
 # 💼 Currently Working
 
-**Desktop Support Engineer**, [COMPANY NAME] · [City], India · [Month Year] – Present
+**Desktop Support Engineer**, Wipro · [City], India · [Month Year] – Present
 
 - 🛠 Troubleshooting hardware, Windows/Linux, application, and network issues for end users
 - 🎫 Handling support requests through [Ticketing Tool] while working within SLAs
