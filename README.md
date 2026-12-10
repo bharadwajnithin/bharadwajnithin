@@ -32,11 +32,10 @@
 public class NithinKS implements SoftwareDeveloper {
 
     private String name       = "Nithin K S";
-    private String role       = " Desktop Support Engineer";
-    private String company    = "Wipro ";
+    private String role       = "Desktop Support Engineer";
     private String education  = "B.E Computer Science & Engineering";
     private String location   = "Mysore, Karnataka, India";
-    
+
     private String[] fixes = {
         "Hardware & Software Troubleshooting", "Windows & Linux Support",
         "Network Issues (LAN / Wi-Fi / VPN)", "Root Cause Analysis"
@@ -45,12 +44,6 @@ public class NithinKS implements SoftwareDeveloper {
     private String[] builds = {
         "Java", "Spring Boot", "React", "Python", "Django",
         "REST APIs", "MySQL", "MongoDB"
-    };
-
-    
-
-    private String[] work_as = {
-        " Desktop support engineer."
     };
 
     @Override
@@ -71,7 +64,7 @@ public class NithinKS implements SoftwareDeveloper {
 
 I enjoy two things: **building software and fixing what's broken.**
 
-By day, I'm a **Desktop Support Engineer at [COMPANY NAME]**, helping people get back to work quickly by solving hardware, software, and network problems. By night, I build full-stack and backend applications with Java, Spring Boot, React, and MongoDB.
+By day, I'm a **Desktop Support Engineer**, helping people get back to work quickly by solving hardware, software, and network problems. By night, I build full-stack and backend applications with Java, Spring Boot, React, and MongoDB.
 
 My primary interests:
 
@@ -84,10 +77,10 @@ My primary interests:
 
 # 💼 Currently Working
 
-**Desktop Support Engineer**, Wipro · [City], India · [Month Year] – Present
+**Desktop Support Engineer**
 
 - 🛠 Troubleshooting hardware, Windows/Linux, application, and network issues for end users
-- 🎫 Handling support requests through [Ticketing Tool] while working within SLAs
+- 🎫 Handling support requests through a ticketing system while working within SLAs
 - 🔌 Resolving connectivity problems across LAN, Wi-Fi, VPN, and email clients
 - 📝 Documenting fixes so the whole team can solve repeat issues faster
 
