@@ -133,17 +133,6 @@ Supporting real users every day shows me how software fails in the real world. I
 
 ---
 
-# 🎯 2026 Goals
-
-- 🔄 Grow from Desktop Support Engineer to Software Engineer
-- 🔄 Master Spring Boot
-- 🔄 Learn Microservices
-- 🔄 Learn AWS
-- 🔄 Master System Design
-- 🔄 Contribute to Open Source
-
----
-
 # 📫 Connect With Me
 
 - 💼 LinkedIn → https://linkedin.com/in/nithin-ks2005
