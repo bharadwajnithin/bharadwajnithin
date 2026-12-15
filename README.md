@@ -66,12 +66,7 @@ I enjoy two things: **building software and fixing what's broken.**
 
 By day, I'm a **Desktop Support Engineer**, helping people get back to work quickly by solving hardware, software, and network problems. By night, I build full-stack and backend applications with Java, Spring Boot, React, and MongoDB.
 
-My primary interests:
 
-- Backend Development
-- Software Engineering
-- Cloud Computing
-- Artificial Intelligence
 
 ---
 
